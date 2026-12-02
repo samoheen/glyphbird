@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 32 32">
+  <title>Glyphbird · 40 px</title>
+  <defs>
+    <linearGradient id="plumage" x1="0%" y1="0%" x2="16%" y2="100%"><stop offset="0" stop-color="#7490e8"/><stop offset="0.36" stop-color="#4c65bb"/><stop offset="1" stop-color="#4056a1"/></linearGradient>
+    <linearGradient id="cheek" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#91aaf4"/><stop offset="0.48" stop-color="#839eec"/><stop offset="1" stop-color="#5b74c9"/></linearGradient>
+    <linearGradient id="quill" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#374e97"/><stop offset="1" stop-color="#253771"/></linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#8297b6"/><stop offset="0.48" stop-color="#a4b4ca"/><stop offset="1" stop-color="#485e7f"/></linearGradient>
+    <linearGradient id="bill-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#9bafc7"/><stop offset="0.58" stop-color="#dce6ef"/><stop offset="1" stop-color="#94a5bd"/></linearGradient>
+    <linearGradient id="crown" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#526cc0"/><stop offset="0.5" stop-color="#394f9a"/><stop offset="1" stop-color="#253770"/></linearGradient>
+    <clipPath id="body-clip"><path d="M3.74 1.03 C6.73 3.24 9.32 2.79 12.6 2.75 C16.52 2.77 20.07 4.15 20.72 7.55 Q21.01 8.87 19.5 10.22 L16.18 15.39 Q15.43 16.86 17.82 18.44 C22.6 20.05 24.0 21.48 24.05 23.25 Q23.39 22.63 22.8 22.46 C23.96 26.18 22.58 28.91 19.67 30.03 C15.06 31.91 8.84 31.15 4.22 28.47 Q2.04 27.1 1.03 25.7 C.68 25.38 .56 24.94 .83 24.09 Q1.32 22.67 2.73 21.48 Q1.76 21.71 .91 22.12 C2.8 21.01 5.42 20.41 7.13 19.03 C8.29 18.04 8.12 16.94 6.9 16.06 C4.38 14.34 3.54 12.16 3.69 10.2 Q3.13 10.64 2.68 11.41 C2.59 8.75 4.18 6.58 6.95 5.55 Q4.76 4.45 3.74 1.03 Z"/></clipPath>
+    <clipPath id="bill-clip"><path d="M19.07 6.58 C21.4 9.32 24.24 10.79 27.07 12.32 C30.14 13.9 31.21 15.9 31.11 18.03 C31.05 20.16 30.02 21.83 28.18 22.93 C28.69 21.02 28.61 19.61 26.88 19.65 C22.9 20.09 18.57 19.58 15.65 17.54 C13.11 15.81 12.92 13.06 14.04 10.75 Q15.39 8.25 19.07 6.58 Z"/></clipPath>
+  </defs>
+  <path id="rear-crest" fill="url(#quill)" d="M1.10 3.9 Q4.85 5.93 8.95 4.85 L12.42 4.89 Q10.18 7.85 7.28 7.84 Q3.57 7.58 1.10 3.9 Z"/>
+  <path id="silhouette" fill="url(#plumage)" d="M3.74 1.03 C6.73 3.24 9.32 2.79 12.6 2.75 C16.52 2.77 20.07 4.15 20.72 7.55 Q21.01 8.87 19.5 10.22 L16.18 15.39 Q15.43 16.86 17.82 18.44 C22.6 20.05 24.0 21.48 24.05 23.25 Q23.39 22.63 22.8 22.46 C23.96 26.18 22.58 28.91 19.67 30.03 C15.06 31.91 8.84 31.15 4.22 28.47 Q2.04 27.1 1.03 25.7 C.68 25.38 .56 24.94 .83 24.09 Q1.32 22.67 2.73 21.48 Q1.76 21.71 .91 22.12 C2.8 21.01 5.42 20.41 7.13 19.03 C8.29 18.04 8.12 16.94 6.9 16.06 C4.38 14.34 3.54 12.16 3.69 10.2 Q3.13 10.64 2.68 11.41 C2.59 8.75 4.18 6.58 6.95 5.55 Q4.76 4.45 3.74 1.03 Z"/>
+  <g clip-path="url(#body-clip)">
+  <path id="breast" fill="url(#cheek)" d="M17.75 5.84 C13.88 5.49 9.28 7.05 8.81 11.08 C8.44 14.27 10.44 16.35 13.81 18.05 C18.65 20.46 20.94 25.34 17.53 30.98 L25.9 31.27 L25.9 5.6 Z"/>
+  <path id="folded-wing" fill="url(#quill)" d="M.63 28.35 C3.35 24.48 6.35 23.13 10.23 22.62 Q12.3 22.41 14.08 21.5 C13.26 24.37 10.9 27.7 8.98 29.16 Q7.34 30.27 5.21 30.54 Z"/>
+  </g>
+  <path id="mandible" fill="url(#steel)" d="M19.07 6.58 C21.4 9.32 24.24 10.79 27.07 12.32 C30.14 13.9 31.21 15.9 31.11 18.03 C31.05 20.16 30.02 21.83 28.18 22.93 C28.69 21.02 28.61 19.61 26.88 19.65 C22.9 20.09 18.57 19.58 15.65 17.54 C13.11 15.81 12.92 13.06 14.04 10.75 Q15.39 8.25 19.07 6.58 Z"/>
+  <g clip-path="url(#bill-clip)">
+  <path id="upper-bill" fill="url(#bill-light)" d="M15.89 5.63 C15.7 10.57 18.68 14.23 23.24 15.95 C26.69 17.19 29.91 18.49 29.42 21.7 L33 21.37 L33 5.5 Z"/>
+  </g>
+  <path id="nostril" fill="#50617d" d="M20.6 10.07 C21.03 9.96 22.4 10.94 22.64 11.53 C22.52 11.79 21.65 11.51 20.95 11.01 Q20.04 10.29 20.6 10.07 Z"/>
+  <ellipse id="socket" cx="16.75" cy="8.62" rx="2.43" ry="2.3" fill="#22335f"/>
+  <ellipse id="sclera" cx="16.75" cy="8.62" rx="1.96" ry="1.9" fill="#f6f9ff"/>
+  <ellipse id="pupil" cx="17.13" cy="8.56" rx="1.17" ry="1.25" fill="#15213b"/>
+  <path id="brow" fill="url(#crown)" d="M3.74 1.03 C6.73 3.24 9.32 2.79 12.6 2.75 C16.58 2.77 20.08 4.26 20.72 7.55 Q21.07 9.51 19.38 8.52 C17.07 7.02 15.28 6.77 13.32 7.15 C9.25 7.84 7.19 10.52 7.2 13.73 C5.85 11.19 6.01 8.08 7.17 5.58 Q4.8 4.54 3.74 1.03 Z"/>
+  <ellipse id="eye-light" cx="16.68" cy="8.22" rx="0.44" ry="0.42" fill="#f7fbff"/>
+</svg>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CPackWiXPatch>
+    <CPackWiXFragment Id="#PRODUCT">
+        <Property Id="GLYPHBIRD_PREVIOUS_INSTALL_ROOT" Secure="yes">
+            <RegistrySearch Id="GlyphbirdInstallRoot" Root="HKCU" Key="Software\Glyphbird\Glyphbird Nightly"
+                Name="InstallDir" Type="raw" Bitness="always64" />
+        </Property>
+        <SetProperty Id="INSTALL_ROOT" Value="[GLYPHBIRD_PREVIOUS_INSTALL_ROOT]" Before="CostFinalize"
+            Sequence="both" Condition="GLYPHBIRD_PREVIOUS_INSTALL_ROOT AND NOT INSTALL_ROOT" />
+    </CPackWiXFragment>
+    <CPackWiXFragment Id="CM_CP_glyphbird.exe">
+        <RegistryValue Root="HKCU" Key="Software\Glyphbird\Glyphbird Nightly" Name="InstallDir"
+            Type="string" Value="[INSTALL_ROOT]" />
+    </CPackWiXFragment>
+</CPackWiXPatch>

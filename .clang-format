@@ -1,0 +1,31 @@
+BasedOnStyle: Google
+ColumnLimit: 120
+IndentWidth: 4
+TabWidth: 4
+AccessModifierOffset: -4
+DerivePointerAlignment: false
+IncludeBlocks: Preserve
+AttributeMacros: [noexcept]
+IndentRequiresClause: false
+IndentWrappedFunctionNames: false
+
+AlignAfterOpenBracket: BlockIndent
+BinPackParameters: false
+BinPackArguments: false
+AllowAllParametersOfDeclarationOnNextLine: false
+AllowAllArgumentsOnNextLine: false
+AlwaysBreakAfterDefinitionReturnType: None
+
+InsertBraces: true
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterControlStatement: MultiLine
+
+PenaltyBreakOpenParenthesis: 5000000
+PenaltyIndentedWhitespace: 100000
+PenaltyBreakFirstLessLess: 0
+PenaltyBreakScopeResolution: 20000000
+PenaltyBreakAssignment: 10000
+PenaltyExcessCharacter: 1000000000
+PenaltyBreakBeforeFirstCallParameter: 1
+PenaltyReturnTypeOnItsOwnLine: 10000000

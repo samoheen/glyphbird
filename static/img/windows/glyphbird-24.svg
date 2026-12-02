@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Glyphbird · 24 px</title>
+  <defs>
+    <linearGradient id="plumage" x1="0%" y1="0%" x2="16%" y2="100%"><stop offset="0" stop-color="#7490e8"/><stop offset="0.36" stop-color="#4c65bb"/><stop offset="1" stop-color="#4056a1"/></linearGradient>
+    <linearGradient id="cheek" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#91aaf4"/><stop offset="0.48" stop-color="#839eec"/><stop offset="1" stop-color="#5b74c9"/></linearGradient>
+    <linearGradient id="quill" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#374e97"/><stop offset="1" stop-color="#253771"/></linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#8297b6"/><stop offset="0.48" stop-color="#a4b4ca"/><stop offset="1" stop-color="#485e7f"/></linearGradient>
+    <linearGradient id="bill-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#9bafc7"/><stop offset="0.58" stop-color="#dce6ef"/><stop offset="1" stop-color="#94a5bd"/></linearGradient>
+    <linearGradient id="crown" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#526cc0"/><stop offset="0.5" stop-color="#394f9a"/><stop offset="1" stop-color="#253770"/></linearGradient>
+    <clipPath id="body-clip"><path d="M2.8 1.05 C5.1 2.7 7.4 2.25 10 2.27 C13.28 2.25 15.65 3.72 16.1 6.27 Q16.3 7.47 15.05 8.25 L12 12.1 Q11.55 13.55 12.95 14.65 C15 16.4 16.7 18.9 15.42 21.05 C13.9 23.83 8.65 23.87 4.65 22.12 C2.62 21.22 1.1 19.99 1 19.04 Q1.13 17.32 5.35 15.33 C6.65 14.53 6.85 13.48 5.48 12.5 C3.63 11.22 2.92 9.42 3.1 7.9 Q2.75 8.12 2.15 8.9 C2.23 6.96 3.25 5.2 5.48 4.43 Q3.75 3.78 2.8 1.05 Z"/></clipPath>
+    <clipPath id="bill-clip"><path d="M14.75 5.4 C16.48 7.04 18.22 8.05 20.43 9.03 C22.62 10.03 23.45 11.45 23.42 13.33 C23.37 15.04 22.46 16.5 20.71 17.35 C21.23 15.53 20.99 14.55 19.52 14.51 C16.28 14.83 13.42 14.17 11.4 12.66 C9.87 11.43 9.51 9.54 10.36 7.94 Q11.5 6.29 14.75 5.4 Z"/></clipPath>
+  </defs>
+  <path id="rear-crest" fill="url(#quill)" d="M.85 3.35 Q3.95 4.88 7.1 4.02 L9.9 3.95 Q7.91 6.82 5.41 6.58 Q2.47 6.38 .85 3.35 Z"/>
+  <path id="silhouette" fill="url(#plumage)" d="M2.8 1.05 C5.1 2.7 7.4 2.25 10 2.27 C13.28 2.25 15.65 3.72 16.1 6.27 Q16.3 7.47 15.05 8.25 L12 12.1 Q11.55 13.55 12.95 14.65 C15 16.4 16.7 18.9 15.42 21.05 C13.9 23.83 8.65 23.87 4.65 22.12 C2.62 21.22 1.1 19.99 1 19.04 Q1.13 17.32 5.35 15.33 C6.65 14.53 6.85 13.48 5.48 12.5 C3.63 11.22 2.92 9.42 3.1 7.9 Q2.75 8.12 2.15 8.9 C2.23 6.96 3.25 5.2 5.48 4.43 Q3.75 3.78 2.8 1.05 Z"/>
+  <g clip-path="url(#body-clip)">
+  <path id="breast" fill="url(#cheek)" d="M13.85 4.71 C10.25 4.48 6.45 6.08 6.28 9.12 C6.16 11.67 8.22 12.9 10.52 14.2 C13.95 16.5 14.68 20.52 12.02 23.62 L17.2 23.8 L17.2 4.71 Z"/>
+  <path id="folded-wing" fill="url(#quill)" d="M.54 22.6 C3.1 18.45 6.95 18.28 10.45 17.49 C9.1 20.5 7.16 22.61 3.82 23.62 Z"/>
+  </g>
+  <path id="mandible" fill="url(#steel)" d="M14.75 5.4 C16.48 7.04 18.22 8.05 20.43 9.03 C22.62 10.03 23.45 11.45 23.42 13.33 C23.37 15.04 22.46 16.5 20.71 17.35 C21.23 15.53 20.99 14.55 19.52 14.51 C16.28 14.83 13.42 14.17 11.4 12.66 C9.87 11.43 9.51 9.54 10.36 7.94 Q11.5 6.29 14.75 5.4 Z"/>
+  <g clip-path="url(#bill-clip)">
+  <path id="upper-bill" fill="url(#bill-light)" d="M11.42 5.03 C11.49 8.37 13.95 11.13 17.95 12 C20.55 12.6 22.5 13.42 22.03 15.75 L25 15.4 L25 5 Z"/>
+  </g>
+  <path id="nostril" fill="#50617d" d="M15.7 8.24 C15.99 7.93 17.07 8.48 17.51 9.15 C17.66 9.53 16.98 9.44 16.39 9.1 Q15.47 8.55 15.7 8.24 Z"/>
+  <ellipse id="socket" cx="12.65" cy="7.05" rx="2.32" ry="2.19" fill="#22335f"/>
+  <ellipse id="sclera" cx="12.65" cy="7.05" rx="1.91" ry="1.8" fill="#f6f9ff"/>
+  <ellipse id="pupil" cx="13.07" cy="7.03" rx="1.13" ry="1.23" fill="#15213b"/>
+  <path id="brow" fill="url(#crown)" d="M2.8 1.05 C5.4 2.77 7.55 2.22 10.02 2.27 C13.48 2.25 15.65 3.9 16.1 6.27 Q16.34 7.8 15.17 7.06 C13.4 5.88 12.02 5.61 10.39 5.79 C7.05 6.1 5.15 8.17 5.04 10.67 C3.82 8.69 4.05 6.38 5.63 4.47 Q3.78 3.8 2.8 1.05 Z"/>
+</svg>
