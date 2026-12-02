@@ -29,6 +29,10 @@
 *.pdb
 *.ilk
 
+# Python tests
+__pycache__/
+.pytest_cache/
+
 # Local development and OS files
 /.vs/
 /.cache/clangd/

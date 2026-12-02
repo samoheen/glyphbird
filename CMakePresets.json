@@ -25,5 +25,18 @@
   "buildPresets": [
     { "name": "default", "configurePreset": "default" },
     { "name": "nightly", "configurePreset": "nightly" }
+  ],
+  "testPresets": [
+    {
+      "name": "default",
+      "configurePreset": "default",
+      "output": { "outputOnFailure": true },
+      "execution": { "noTestsAction": "error" }
+    },
+    {
+      "name": "nightly",
+      "inherits": "default",
+      "configurePreset": "nightly"
+    }
   ]
 }

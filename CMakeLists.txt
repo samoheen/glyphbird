@@ -29,7 +29,6 @@ add_executable(glyphbird WIN32
     src/app/main.cpp
     src/app/main_window.cpp
     src/app/config_viewer.cpp
-    src/config/config_input.cpp
     src/di/app_component.cpp
     src/platform/win32/config_files.cpp
     src/platform/win32/popup_menu.cpp
@@ -64,12 +63,20 @@ if(GLYPHBIRD_CONFIG_PROFILE STREQUAL "nightly"
     include(cmake/NightlyPackaging.cmake)
 endif()
 
+option(BUILD_TESTING "Enable Glyphbird tests" OFF)
+
 add_custom_target(analyze
     COMMAND "${CMAKE_COMMAND}"
         "-DBUILD_DIR=${CMAKE_CURRENT_BINARY_DIR}"
         "-DPOINTER_SIZE=${CMAKE_SIZEOF_VOID_P}"
+        "-DBUILD_TESTING=${BUILD_TESTING}"
         -P "${CMAKE_CURRENT_SOURCE_DIR}/cmake/Analyze.cmake"
     WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
     USES_TERMINAL
     VERBATIM
 )
+
+if(BUILD_TESTING)
+    enable_testing()
+    add_subdirectory(tests)
+endif()

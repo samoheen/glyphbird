@@ -46,12 +46,16 @@ set(cppcheck_platform win64)
 if(POINTER_SIZE EQUAL 4)
     set(cppcheck_platform win32W)
 endif()
+set(cppcheck_libraries --library=windows)
+if(BUILD_TESTING)
+    list(APPEND cppcheck_libraries --library=googletest)
+endif()
 message(STATUS "Cppcheck (${cppcheck_platform})")
 execute_process(
     COMMAND "${cppcheck}"
         "--project=${compile_database}"
         "--platform=${cppcheck_platform}"
-        --library=windows
+        ${cppcheck_libraries}
         --enable=warning,style,performance,portability
         --suppress=missingIncludeSystem
         --error-exitcode=1
